@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Mahbubul Alam — AI-Driven Cybersecurity Researcher</title>
+<meta name="description" content="Md Mahbubul Alam builds AI-driven cybersecurity tools that detect threats and protect U.S. critical infrastructure. Central Michigan University.">
+<link rel="icon" href="data:,">
+<style>
+:root{
+  color-scheme: light;
+  --ink:#1c2430; --muted:#55606e; --faint:#7c8794;
+  --line:#e3e7ec; --bg:#ffffff; --wash:#f6f8fa;
+  --accent:#1d4ed8; --accent-soft:#eaf0fe;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+header{padding:72px 0 8px}
+h1{font-family:var(--serif);font-size:clamp(2.1rem,6vw,3rem);font-weight:600;line-height:1.12;margin:0 0 10px;letter-spacing:-.01em}
+.role{font-size:1.08rem;color:var(--accent);font-weight:600;margin:0 0 20px}
+.intro{font-size:1.12rem;line-height:1.7;max-width:44em;margin:0 0 36px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.fact{padding:18px 20px 18px 0}
+.fact + .fact{border-left:1px solid var(--line);padding-left:20px}
+.fact dt{font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);margin:0 0 5px}
+.fact dd{margin:0;font-size:.98rem;line-height:1.5}
+
+section{padding:52px 0 4px}
+h2{font-family:var(--serif);font-size:1.65rem;font-weight:600;margin:0 0 8px}
+.lede{color:var(--muted);margin:0 0 26px;max-width:44em}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--wash);border:1px solid var(--line);border-radius:12px;padding:22px 20px;display:flex;flex-direction:column}
+.card .tag{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.card h3{font-size:1.06rem;line-height:1.4;margin:0 0 10px}
+.card p{font-size:.94rem;color:var(--muted);line-height:1.6;margin:0 0 16px}
+.card .metric{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
+.card .metric strong{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:600;line-height:1.2}
+.card .metric span{font-size:.85rem;color:var(--muted)}
+.card .venue{font-size:.85rem;color:var(--faint);margin:12px 0 0}
+
+.pub-note{font-size:.92rem;color:var(--muted);margin:0 0 6px}
+ol.pubs{list-style:none;counter-reset:pub;margin:0;padding:0}
+ol.pubs li{counter-increment:pub;display:grid;grid-template-columns:2.2rem 1fr auto;gap:6px 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+ol.pubs li::before{content:counter(pub) ".";font-family:var(--serif);color:var(--faint);font-size:1.05rem;padding-top:1px}
+.pub-title{font-weight:600;line-height:1.45}
+.pub-meta{color:var(--muted);font-size:.94rem;line-height:1.55;margin-top:3px}
+.cites{text-align:right;white-space:nowrap;padding-top:2px}
+.cites strong{font-family:var(--serif);font-size:1.25rem;font-weight:600;display:block;line-height:1.15}
+.cites span{font-size:.78rem;color:var(--faint)}
+h3.sub{font-size:1.05rem;margin:34px 0 4px}
+.status{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.78rem;font-weight:700;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+
+.timeline{margin:6px 0 0;padding:0;list-style:none}
+.timeline li{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.timeline .when{color:var(--faint);font-size:.92rem;font-weight:600;padding-top:2px;white-space:nowrap}
+.timeline h3{font-size:1.03rem;margin:0 0 2px}
+.timeline .org{color:var(--muted);font-size:.95rem;margin:0 0 6px}
+.timeline p{margin:0;color:var(--muted);font-size:.96rem;max-width:42em}
+
+.recog{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.recog .box{border:1px solid var(--line);border-radius:12px;padding:20px}
+.recog h3{margin:0 0 8px;font-size:1rem}
+.recog p{margin:0;color:var(--muted);font-size:.95rem}
+.recog .big{font-family:var(--serif);font-size:1.9rem;font-weight:600;color:var(--ink);line-height:1.1;display:block;margin-bottom:4px}
+
+.contact{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.contact li{border-bottom:1px solid var(--line)}
+.contact a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 2px;color:var(--ink);min-height:44px}
+.contact a:hover{text-decoration:none}
+.contact a:hover .where{color:var(--accent);text-decoration:underline}
+.contact .what{font-weight:600}
+.contact .where{color:var(--muted);font-size:.93rem;text-align:right;word-break:break-all}
+
+footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;color:var(--faint);font-size:.9rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:720px){
+  header{padding-top:48px}
+  .facts{grid-template-columns:1fr}
+  .fact{padding:14px 0}
+  .fact + .fact{border-left:none;border-top:1px solid var(--line);padding-left:0}
+  .cards{grid-template-columns:1fr}
+  .recog{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:2px}
+  ol.pubs li{grid-template-columns:1.8rem 1fr}
+  .cites{grid-column:2;text-align:left;display:flex;gap:7px;align-items:baseline}
+  .cites strong{display:inline;font-size:1.05rem}
+}
+@media print{
+  body{font-size:12pt}
+  a{color:var(--ink)}
+  section{padding-top:28px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Md Mahbubul Alam</h1>
+  <p class="role">AI-Driven Cybersecurity Researcher · Central Michigan University</p>
+  <p class="intro">I build AI-driven cybersecurity tools that detect threats and protect U.S. critical infrastructure. Before research, I spent more than ten years running ISP and national backbone networks, so I design defenses for the networks I used to operate.</p>
+  <dl class="facts">
+    <div class="fact">
+      <dt>Position</dt>
+      <dd>College of Business Administration, Central Michigan University, Mount Pleasant, Michigan</dd>
+    </div>
+    <div class="fact">
+      <dt>Research</dt>
+      <dd>AI-driven threat detection for communications and IT/cloud networks</dd>
+    </div>
+    <div class="fact">
+      <dt>Education</dt>
+      <dd>M.S. in Information Systems, major in Cybersecurity, Central Michigan University</dd>
+    </div>
+  </dl>
+</header>
+
+<section id="research" aria-labelledby="research-h">
+  <h2 id="research-h">Research</h2>
+  <p class="lede">One programme, three stages: warn before the attack, stop it while it runs, and make the crime itself less worth doing.</p>
+  <div class="cards">
+    <article class="card">
+      <p class="tag">Stage 1 · Before the attack</p>
+      <h3>AI-Driven Predictive Cybersecurity</h3>
+      <p>Models that read early signals in network traffic and warn operators before an attack on critical infrastructure networks fully lands.</p>
+      <div class="metric">
+        <strong>16 of 21</strong>
+        <span>attack episodes warned within 72 hours, median lead time 36 hours</span>
+      </div>
+      <p class="venue">IEEE AISS 2026, Hefei — accepted for online oral presentation, 18–20 December 2026</p>
+    </article>
+    <article class="card">
+      <p class="tag">Stage 2 · During the attack</p>
+      <h3>Real-Time AI Detection and Mitigation</h3>
+      <p>Live detection of cyber threats and anomalous flows in critical infrastructure services, paired with mitigation that acts while the attack is still running.</p>
+      <div class="metric">
+        <strong>F1 98.77%</strong>
+        <span>detection score, with a 3.97% false-positive rate at the mitigation point</span>
+      </div>
+      <p class="venue">IEEE ICNGN 2026, Hong Kong — presented December 2026</p>
+    </article>
+    <article class="card">
+      <p class="tag">Stage 3 · Behind the attack</p>
+      <h3>The Economics of Cyber Crime Against Critical Infrastructure</h3>
+      <p>A game-theoretic framework, built on a Stackelberg model, for changing the attacker's payoff — so the crime stops being worth the risk.</p>
+      <div class="metric">
+        <strong>Stackelberg</strong>
+        <span>defender–attacker payoff model for disrupting threat incentives</span>
+      </div>
+      <p class="venue">Manuscript in preparation</p>
+    </article>
+  </div>
+</section>
+
+<section id="publications" aria-labelledby="pubs-h">
+  <h2 id="pubs-h">Publications</h2>
+  <p class="pub-note">31 citations, h-index 3 (Google Scholar, December 2026). Citation counts per paper are from Google Scholar, December 2026.</p>
+
+  <h3 class="sub">Journal papers</h3>
+  <ol class="pubs">
+    <li>
+      <div>
+        <span class="pub-title"><a href="https://doi.org/10.32996/fcsai.2026.5.12.7">AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure</a></span>
+        <div class="pub-meta">M. I. Khan, M. M. Alam, J. Reza, S. K. Ghosh &amp; S. Islam. <em>Frontiers in Computer Science and Artificial Intelligence</em>, 5(12), 90–95, 2026.</div>
+      </div>
+      <div class="cites"><strong>6</strong><span>citations</span></div>
+    </li>
+    <li>
+      <div>
+        <span class="pub-title"><a href="https://doi.org/10.32996/fcsai.2026.5.9.3">Hybrid Cybersecurity: AI Models for Predicting Threats Across Multi-Cloud for US Business Environment</a></span>
+        <div class="pub-meta">M. M. Alam, M. I. Khan &amp; S. M. Sayem. <em>Frontiers in Computer Science and Artificial Intelligence</em>, 5(9), 59–66, 2026.</div>
+      </div>
+      <div class="cites"><strong>13</strong><span>citations</span></div>
+    </li>
+    <li>
+      <div>
+        <span class="pub-title"><a href="https://doi.org/10.17762/jidmis.v3.3714">Business Analytics for Cyber Fraud Resilience Using Explainable AI to Detect Adaptive Synthetic Identities in Digital Account Opening</a></span>
+        <div class="pub-meta">A. H. Sazu, M. M. Alam &amp; A Sholomer. <em>Journal of Intelligent Decision Making and Information Science</em>, 3(12s), 2026.</div>
+      </div>
+      <div class="cites"><strong>12</strong><span>citations</span></div>
+    </li>
+    <li>
+      <div>
+        <span class="pub-title"><a href="https://doi.org/10.32996/jcsts.2024.6.4.19">The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses</a></span>
+        <div class="pub-meta">M. M. Alam, A Sholomer &amp; S. M. Sayem. <em>Journal of Computer Science and Technology Studies</em>, 6(4), 184–188, 2024.</div>
+      </div>
+      <div class="cites"><strong>—</strong><span>citations</span></div>
+    </li>
+  </ol>
+
+  <h3 class="sub">IEEE conference papers</h3>
+  <ol class="pubs">
+    <li>
+      <div>
+        <span class="pub-title">Real-Time AI Detection and Mitigation of Cyber Threat and Anomalous Flows in Critical Infrastructure Services</span><span class="status">Presented</span>
+        <div class="pub-meta">M. M. Alam &amp; A Sholomer. 5th International Conference on Intelligent Computing and Next Generation Networks (IEEE ICNGN 2026), Hong Kong, 12–14 December 2026. Paper 297; oral presentation completed, certificate received.</div>
+      </div>
+      <div></div>
+    </li>
+    <li>
+      <div>
+        <span class="pub-title">AI-Driven Predictive Cybersecurity: Detecting and Preventing Threats to U.S. Critical Infrastructure Networks</span><span class="status">Accepted</span>
+        <div class="pub-meta">M. M. Alam &amp; A Sholomer. IEEE AISS 2026, Hefei, China, 18–20 December 2026. Paper #40233; accepted for online oral presentation.</div>
+      </div>
+      <div></div>
+    </li>
+  </ol>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience</h2>
+  <p class="lede">More than ten years in ISP, IIG, NIX, and IP-core networks and data center operations in Bangladesh — BGP, MPLS, OSPF, IS-IS, QoS, VPN, SD-WAN, and infrastructure security, with Cisco, Juniper, and MikroTik.</p>
+  <ul class="timeline">
+    <li>
+      <div class="when">2023 – 2024</div>
+      <div>
+        <h3>Senior Manager, IP Data Network</h3>
+        <p class="org">Fiber@Home Ltd (NTTN), Dhaka</p>
+        <p>Led IP backbone operations for nationwide broadband transport infrastructure. Role ended July 2024.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">2021 – 2023</div>
+      <div>
+        <h3>Senior IP Engineer</h3>
+        <p class="org">DigiCon Telecommunication Ltd (ISP &amp; NIX) / Apple Communication Ltd (IIG), Dhaka</p>
+        <p>Ran core ISP, IIG, and NIX routing, including BGP peering and route policy.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">2019 – 2021</div>
+      <div>
+        <h3>Senior Network Engineer</h3>
+        <p class="org">Provident Technology, Dhaka</p>
+        <p>Service-provider and corporate network design, BGP peering, and prefix control.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">2014 – 2018</div>
+      <div>
+        <h3>Assistant Manager</h3>
+        <p class="org">Royal Green Ltd, Dhaka</p>
+        <p>Led a team of 15 engineers serving 7,000+ clients. ISP and IPTSP core network design, deployment, and 24×7 operations.</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">2017 – 2021</div>
+      <div>
+        <h3>Technical Instructor (part-time)</h3>
+        <p class="org">Linux Pathshala Ltd, Dhaka</p>
+        <p>CCNA and CCNP enterprise networking training, and ISP setup workshops.</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section id="education" aria-labelledby="edu-h">
+  <h2 id="edu-h">Education</h2>
+  <ul class="timeline">
+    <li>
+      <div class="when">2024 – 2026</div>
+      <div>
+        <h3>M.S. in Information Systems, major in Cybersecurity</h3>
+        <p class="org">Central Michigan University, Mount Pleasant, Michigan, USA</p>
+      </div>
+    </li>
+    <li>
+      <div class="when">2010 – 2014</div>
+      <div>
+        <h3>B.Sc. in Computer Science and Engineering</h3>
+        <p class="org">Dhaka International University, Bangladesh</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section id="recognition" aria-labelledby="rec-h">
+  <h2 id="rec-h">Recognition</h2>
+  <div class="recog">
+    <div class="box">
+      <span class="big">12</span>
+      <h3>Verified peer reviews</h3>
+      <p>Recorded on ORCID across six venues, including IEEE Transactions on Dependable and Secure Computing, IEEE Networking Letters, IEEE Access, and Emerald's Journal of Enterprise Information Management.</p>
+    </div>
+    <div class="box">
+      <span class="big">CCIE #61486</span>
+      <h3>Certification and memberships</h3>
+      <p>CCIE Enterprise Infrastructure #61486. Member of IEEE, ISACA, and NANOG.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h">Get in touch</h2>
+  <p class="lede">For research collaboration, peer review, or speaking, email is fastest.</p>
+  <ul class="contact">
+    <li><a href="mailto:mahbubb@icloud.com"><span class="what">Email</span><span class="where">mahbubb@icloud.com</span></a></li>
+    <li><a href="Alam-Academic-CV.pdf"><span class="what">CV</span><span class="where">Alam-Academic-CV.pdf</span></a></li>
+    <li><a href="https://orcid.org/0009-0008-8549-7496"><span class="what">ORCID</span><span class="where">0009-0008-8549-7496</span></a></li>
+    <li><a href="https://scholar.google.com/citations?user=QHvTIF4AAAAJ"><span class="what">Google Scholar</span><span class="where">31 citations · h-index 3</span></a></li>
+    <li><a href="https://www.linkedin.com/in/immahbub"><span class="what">LinkedIn</span><span class="where">in/immahbub</span></a></li>
+    <li><a href="https://github.com/md-mahbubul-alam"><span class="what">GitHub</span><span class="where">md-mahbubul-alam</span></a></li>
+  </ul>
+</section>
+
+<footer>
+  <span>© 2026 Md Mahbubul Alam</span>
+  <span>Mount Pleasant, Michigan, USA</span>
+</footer>
+
+</div>
+</body>
+</html>
